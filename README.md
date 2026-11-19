@@ -5,7 +5,7 @@
 ## 🌟 About Me
 
 <p align="left">
-  Computer Science graduate from Fayoum University with an ITI Professional Diploma in Cross-Platform Application Development. I build modern, responsive, and user-friendly web and mobile applications using React.js, Next.js, Node.js, and Flutter.
+  Computer Science graduate from Fayoum University with an ITI Professional Diploma in Cross-Platform Application Development. I build modern, responsive, and user-friendly web and mobile applications(Flutter) and frontend (React.js,Next.js).
 </p>
 
 <p align="left">
@@ -14,36 +14,37 @@
 
 ## 💻 Featured Projects
 
-🍰 Yum Slice – Online Cake Store
+ Yum Slice
 
 A full-stack e-commerce platform for ordering cakes, built with Flutter and the MERN stack.
 [Live Demo](https://lnkd.in/p/dsU7DCaK)
 
-🌱 Plant Nursery – E-commerce Website
+ Plant Nursery
 
 An Angular-based e-commerce application for browsing and purchasing plants.
 [Live Demo](https://plant-nursery-ecommerce-366o.vercel.app/home)
 
- 🧠 Lunar Memory – Memory Matching Game
+ Tasky App
+  
+A task management mobile application that helps users organize and track their daily activities.
+[Live Demo](https://lnkd.in/p/d3chMgsa)
+
+  Lunar Memory 
 
 A browser-based game designed to test and improve short-term memory through card-matching challenges.
 [Live Demo](https://github.com/Sara119Elsayed/Memory-Game/blob/main/image.png)
 
- 📱 Tasky App – Flutter Task Manager
 
-A task management mobile application that helps users organize and track their daily activities.
-[Live Demo](https://lnkd.in/p/d3chMgsa)
-
- 🎬 Movies Website
+  Movies Website
 
 A responsive movie website for exploring trending movies and viewing movie details
 [Live Demo](https://lnkd.in/p/dwfCmkeJ)
 
- 🛒 E-Commerce – Frontend Application
+  E-Commerce
 
 A modern e-commerce web application built with React.js, focusing on a smooth shopping experience and responsive design.
 
- 🛍️ Shelfy – E-Commerce Admin Dashboard
+  Shelfy 
 
 A modern and responsive admin dashboard for managing and monitoring e-commerce platform data using RESTful APIs.
 
