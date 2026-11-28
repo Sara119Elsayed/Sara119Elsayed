@@ -14,15 +14,15 @@
 
 ## 💻 Featured Projects
 
-### <a href="GITHUB_REPOSITORY_URL" target="_blank">YumSlice</a>
+### <a href="https://github.com/Sara119Elsayed/cakes_store_frontend" target="_blank">YumSlice</a>
 
 A full-stack cake e-commerce platform developed using Flutter and the MERN stack [Live Demo](https://lnkd.in/p/dsU7DCaK)
 
-### <a href="GITHUB_REPOSITORY_URL" target="_blank">Plant Nursery</a>
+### <a href="" target="_blank">Plant-Nursery</a>
 
 A responsive e-commerce application built with Angular, allowing users to browse, explore, and purchase plants through an intuitive shopping experience [Live Demo](https://plant-nursery-ecommerce-366o.vercel.app/home)
 
-### <a href="GITHUB_REPOSITORY_URL" target="_blank">Tasky-App</a>
+### <a href="https://github.com/Sara119Elsayed/Taskyapp" target="_blank">Tasky-App</a>
 
 A Flutter task management application built with clean architecture and state management [Live Demo](https://lnkd.in/p/d3chMgsa)
 
@@ -30,15 +30,15 @@ A Flutter task management application built with clean architecture and state ma
 
 An interactive browser-based memory matching game developed featuring dynamic card interactions and a responsive user interface [Live Demo](https://github.com/Sara119Elsayed/Memory-Game/blob/main/image.png)
 
-### <a href="GITHUB_REPOSITORY_URL" target="_blank">Movies-Website</a>
+### <a href="https://github.com/Sara119Elsayed/Movie" target="_blank">Movies-Website</a>
 
 A responsive movie website for exploring trending movies and viewing movie details [Live Demo](https://lnkd.in/p/dwfCmkeJ)
 
-### <a href="GITHUB_REPOSITORY_URL" target="_blank">E-Commerce-Website</a>
+### <a href="https://github.com/Sara119Elsayed/E-commerce" target="_blank">E-Commerce-Website</a>
 
 A modern e-commerce web application, focusing on a smooth shopping experience and responsive design.
 
-### <a href="GITHUB_REPOSITORY_URL" target="_blank">Shelfy-Admin-Dashboard</a>
+### <a href="https://github.com/Sara119Elsayed/Dashboard-Shelfly-Shop" target="_blank">Shelfy-Admin-Dashboard</a>
 
 A responsive e-commerce administration dashboard built with React.js and Tailwind CSS, integrating RESTful APIs
 
