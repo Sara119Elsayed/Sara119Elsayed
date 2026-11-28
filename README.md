@@ -14,39 +14,34 @@
 
 ## 💻 Featured Projects
 
- Yum Slice
+### <a href="GITHUB_REPOSITORY_URL" target="_blank">YumSlice</a>
 
-A full-stack e-commerce platform for ordering cakes, built with Flutter and the MERN stack.
-[Live Demo](https://lnkd.in/p/dsU7DCaK)
+A full-stack cake e-commerce platform developed using Flutter and the MERN stack [Live Demo](https://lnkd.in/p/dsU7DCaK)
 
- Plant Nursery
+### <a href="GITHUB_REPOSITORY_URL" target="_blank">Plant Nursery</a>
 
-An Angular-based e-commerce application for browsing and purchasing plants.
-[Live Demo](https://plant-nursery-ecommerce-366o.vercel.app/home)
+A responsive e-commerce application built with Angular, allowing users to browse, explore, and purchase plants through an intuitive shopping experience [Live Demo](https://plant-nursery-ecommerce-366o.vercel.app/home)
 
- Tasky App
-  
-A task management mobile application that helps users organize and track their daily activities.
-[Live Demo](https://lnkd.in/p/d3chMgsa)
+### <a href="GITHUB_REPOSITORY_URL" target="_blank">Tasky-App</a>
 
-  Lunar Memory 
+A Flutter task management application built with clean architecture and state management [Live Demo](https://lnkd.in/p/d3chMgsa)
 
-A browser-based game designed to test and improve short-term memory through card-matching challenges.
-[Live Demo](https://github.com/Sara119Elsayed/Memory-Game/blob/main/image.png)
+### <a href="https://github.com/Sara119Elsayed/Memory-Game" target="_blank">Lunar-Memory</a>
 
+An interactive browser-based memory matching game developed featuring dynamic card interactions and a responsive user interface [Live Demo](https://github.com/Sara119Elsayed/Memory-Game/blob/main/image.png)
 
-  Movies Website
+### <a href="GITHUB_REPOSITORY_URL" target="_blank">Movies-Website</a>
 
-A responsive movie website for exploring trending movies and viewing movie details
-[Live Demo](https://lnkd.in/p/dwfCmkeJ)
+A responsive movie website for exploring trending movies and viewing movie details [Live Demo](https://lnkd.in/p/dwfCmkeJ)
 
-  E-Commerce
+### <a href="GITHUB_REPOSITORY_URL" target="_blank">E-Commerce-Website</a>
 
-A modern e-commerce web application built with React.js, focusing on a smooth shopping experience and responsive design.
+A modern e-commerce web application, focusing on a smooth shopping experience and responsive design.
 
-  Shelfy 
+### <a href="GITHUB_REPOSITORY_URL" target="_blank">Shelfy-Admin-Dashboard</a>
 
-A modern and responsive admin dashboard for managing and monitoring e-commerce platform data using RESTful APIs.
+A responsive e-commerce administration dashboard built with React.js and Tailwind CSS, integrating RESTful APIs
+
 
 
 ## 🛠️ Tech Stack & Tools
